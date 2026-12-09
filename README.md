@@ -382,7 +382,7 @@ The repository is organized into the following directories:
 ## Contributing
 
 Contributions to TLang are welcome, including bug fixes, documentation
-improvements, examples, and feature proposals.
+improvements, examples, and feature proposals
 
 Before contributing, please review the
 [Contribution Guidelines](CONTRIBUTING.md).
